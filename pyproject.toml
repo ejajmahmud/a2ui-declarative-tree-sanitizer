@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "a2ui-declarative-tree-sanitizer"
+version = "0.1.0"
+description = "Validates A2UI and Open-JSON-UI declarative component trees against catalog allowlists, depth bounds, JSON Pointers, and safe actions"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+a2ui-declarative-tree-sanitizer = "a2ui_declarative_tree_sanitizer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["a2ui_declarative_tree_sanitizer*"]
